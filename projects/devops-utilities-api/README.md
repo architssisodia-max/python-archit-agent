@@ -4,7 +4,7 @@
 
 Internal API surface for common DevOps utilities, intended for internal teams:
 
-- AWS Resources APIs
+- AWS Resources API
 - Metrics
 - Log Analysis
 
